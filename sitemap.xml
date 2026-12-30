@@ -1,6 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://glitchy.camera/</loc></url>
-  <url><loc>https://glitchy.camera/privacy.html</loc></url>
-  <url><loc>https://glitchy.camera/support.html</loc></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://glitchy.camera/sitemap-en.xml</loc></sitemap>
+</sitemapindex>
